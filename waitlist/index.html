@@ -131,7 +131,7 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <footer><div class="wrap">TurnoverCover Kelowna is being tested by Mani, a journalism student at Okanagan College in Kelowna. Questions or a story about a turnover gone wrong? Reply to any email from us, we read everything.</div></footer>
 
 <script>
-const ENDPOINT = "https://formsubmit.co/ajax/mukeshsarwa33@gmail.com";
+const ENDPOINT = "https://formsubmit.co/ajax/efa06f84296968bec8d56f5484673feb";
 document.getElementById("waitlist").addEventListener("submit", async function(e){
   e.preventDefault();
   const form = e.target, btn = document.getElementById("submitBtn"), status = document.getElementById("status");
@@ -140,7 +140,8 @@ document.getElementById("waitlist").addEventListener("submit", async function(e)
   new FormData(form).forEach((v,k)=>{ if(k==="_honey") return; if(data[k]){ data[k] = [].concat(data[k], v).join(", "); } else { data[k]=v; } });
   data._subject = "New TurnoverCover Kelowna waitlist signup";
   data._template = "table";
-  btn.disabled = true; btn.textContent = "Sending";
+  data._captcha = "false";
+  btn.disabled = true; btn.textContent = "Sending, this can take up to a minute";
   status.className = ""; status.textContent = "";
   try{
     const res = await fetch(ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body: JSON.stringify(data)});
@@ -154,7 +155,9 @@ document.getElementById("waitlist").addEventListener("submit", async function(e)
     }
   }catch(err){
     status.className = "err";
-    status.textContent = "That did not send. Please try again in a minute, your answers are still filled in.";
+    const lines = Object.entries(data).filter(([k])=>!k.startsWith("_")).map(([k,v])=>k+": "+v).join("\n");
+    const mail = "mailto:mukeshsarwa33@gmail.com?subject="+encodeURIComponent("TurnoverCover Kelowna waitlist signup")+"&body="+encodeURIComponent(lines);
+    status.innerHTML = 'That did not send automatically. <a href="'+mail+'">Tap here to send your answers by email instead</a>, it takes ten seconds.';
   }finally{
     btn.disabled = false; btn.textContent = "Join the waitlist";
   }
