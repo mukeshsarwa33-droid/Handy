@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TurnoverCover Kelowna, coming soon</title>
-<meta name="description" content="Turnover cleaning for Kelowna Airbnb hosts with guaranteed backup cover. Join the waitlist and tell us what you actually need.">
+<meta name="description" content="Mani, journalism student in Kelowna, testing backup cover for hosts. $75 to $150 only if a backup cleaner is found, no monthly fee, not live yet.">
 <style>
 :root{--ink:#17242b;--muted:#5b6b73;--lake:#0e6b7a;--lake2:#0a4f5a;--sand:#f7f3ea;--card:#ffffff;--line:#e3ddd0;--accent:#e8a33d}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55}
@@ -37,6 +37,7 @@ button:hover{background:var(--lake2)}button:disabled{opacity:.6;cursor:wait}
 #status.err{display:block;background:#fdecec;color:#7f1d1d;border:1px solid #f5c2c2}
 footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 .hp{position:absolute;left:-9999px;opacity:0}
+.hero-btn{display:inline-block;margin-top:22px;background:#fff;color:var(--lake2);font-weight:700;padding:14px 22px;border-radius:12px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -44,24 +45,32 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <span class="badge">Coming soon to Kelowna, BC</span>
 <p class="eyebrow">TurnoverCover Kelowna</p>
 <h1>Guest checks out at 11. Next guest arrives at 4. Your cleaner just cancelled.</h1>
-<p class="lead">We are building turnover cleaning for Kelowna Airbnb hosts with guaranteed backup cover, photo proof after every clean, and booking that follows your calendar.</p>
-<p class="small">It is not live yet. Join the waitlist and answer a few honest questions, so we build what hosts here actually need, not what we guess they need.</p>
+<p class="lead">Mani here, journalism student at Okanagan College. I am testing backup cover for Kelowna hosts.</p>
+<p class="small">No monthly fee, $75 to $150 only on the day a cleaner cancels and I find a replacement, clean paid at normal rate. Not live yet, no money today. Answer a few honest questions so I build what hosts here actually need.</p>
+<a class="hero-btn" href="#waitlist-form">Answer 4 quick questions</a>
 </div></header>
 
 <div class="wrap"><div class="features">
-<div class="feature"><h3>Guaranteed backup cover</h3><p>If your cleaner cancels on a same day turn, a vetted backup is lined up before it becomes your emergency.</p></div>
+<div class="feature"><h3>Backup cover</h3><p>If your cleaner cancels on a same day turn, I try to find a replacement. No fee if I cannot.</p></div>
 <div class="feature"><h3>Photo proof, every time</h3><p>Guest ready photos after each turnover, so you can see the place is ready without driving over.</p></div>
 <div class="feature"><h3>Built around your calendar</h3><p>Checkouts and check ins drive the schedule, including weekends and busy changeover days.</p></div>
 </div></div>
 
-<section><div class="wrap">
+<section id="waitlist-form"><div class="wrap">
 <h2>Join the waitlist</h2>
-<p class="sub">Two minutes. Your answers decide what we build first, what it should cost, and whether guaranteed cover is worth switching for. No spam, and we will only email you about the pilot.</p>
+<p class="sub">Email first, rest optional. Your answers decide what we build first, what it should cost, and whether backup cover is worth trying. No spam, and we will only email you about the pilot.</p>
 
 <form id="waitlist" novalidate>
 <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
-<fieldset><legend>Who are you?</legend><div class="opts">
-<label><input type="radio" name="role" value="Airbnb host" required>Airbnb host</label>
+<div class="grid2">
+<fieldset><label class="q" for="name">Your name</label>
+<input id="name" name="name" type="text" autocomplete="name" placeholder="First name is fine"></fieldset>
+<fieldset><label class="q" for="email">Email for the waitlist</label>
+<input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></fieldset>
+</div>
+
+<fieldset><legend>Who are you? (optional)</legend><div class="opts">
+<label><input type="radio" name="role" value="Airbnb host">Airbnb host</label>
 <label><input type="radio" name="role" value="Property manager">Property manager</label>
 <label><input type="radio" name="role" value="Co-host">Co-host</label>
 <label><input type="radio" name="role" value="Cleaner">Cleaner</label>
@@ -70,13 +79,13 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 
 <div class="grid2">
 <fieldset><label class="q" for="listings">How many listings do you look after?</label>
-<select id="listings" name="listings" required><option value="">Choose one</option><option>1</option><option>2 to 3</option><option>4 to 10</option><option>11 to 25</option><option>More than 25</option><option>None yet</option></select></fieldset>
+<select id="listings" name="listings"><option value="">Choose one</option><option>1</option><option>2 to 3</option><option>4 to 10</option><option>11 to 25</option><option>More than 25</option><option>None yet</option></select></fieldset>
 <fieldset><label class="q" for="turnovers">Turnovers in a busy month?</label>
-<select id="turnovers" name="turnovers_per_busy_month" required><option value="">Choose one</option><option>1 to 4</option><option>5 to 10</option><option>11 to 20</option><option>21 to 40</option><option>More than 40</option></select></fieldset>
+<select id="turnovers" name="turnovers_per_busy_month"><option value="">Choose one</option><option>1 to 4</option><option>5 to 10</option><option>11 to 20</option><option>21 to 40</option><option>More than 40</option></select></fieldset>
 </div>
 
-<fieldset><legend>Who cleans between guests right now?</legend><div class="opts">
-<label><input type="radio" name="who_cleans_now" value="I clean it myself" required>I clean it myself</label>
+<fieldset><legend>Who cleans between guests right now? (optional)</legend><div class="opts">
+<label><input type="radio" name="who_cleans_now" value="I clean it myself">I clean it myself</label>
 <label><input type="radio" name="who_cleans_now" value="One trusted cleaner">One trusted cleaner</label>
 <label><input type="radio" name="who_cleans_now" value="A cleaning company">A cleaning company</label>
 <label><input type="radio" name="who_cleans_now" value="Whoever is available">Whoever is available</label>
@@ -86,8 +95,8 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <fieldset><label class="q" for="headache">What is your biggest headache with turnovers?</label>
 <textarea id="headache" name="biggest_headache" placeholder="Cancellations, laundry, same day turns, quality, price, anything. In your own words."></textarea></fieldset>
 
-<fieldset><legend>What would you actually use? Pick any.</legend><div class="opts">
-<label><input type="checkbox" name="features" value="Guaranteed backup cover">Guaranteed backup cover</label>
+<fieldset><legend>What would you actually use? Pick any. (optional)</legend><div class="opts">
+<label><input type="checkbox" name="features" value="Backup cover">Backup cover</label>
 <label><input type="checkbox" name="features" value="Photo proof">Photo proof</label>
 <label><input type="checkbox" name="features" value="Calendar synced booking">Calendar synced booking</label>
 <label><input type="checkbox" name="features" value="Laundry and linens">Laundry and linens</label>
@@ -103,24 +112,18 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <input id="area" name="area" type="text" placeholder="Kelowna, West Kelowna, Big White"></fieldset>
 </div>
 
-<fieldset><legend>Would guaranteed backup cover make you switch?</legend><div class="opts">
-<label><input type="radio" name="switch_for_backup" value="Yes" required>Yes</label>
+<fieldset><legend>Would backup cover make you try it? (optional)</legend><div class="opts">
+<label><input type="radio" name="switch_for_backup" value="Yes">Yes</label>
 <label><input type="radio" name="switch_for_backup" value="Maybe, depends on price">Maybe, depends on price</label>
 <label><input type="radio" name="switch_for_backup" value="No, I am happy now">No, I am happy now</label>
 </div></fieldset>
 
-<fieldset><legend>Want to join a small pilot when we launch?</legend><div class="opts">
-<label><input type="radio" name="pilot_interest" value="Yes, count me in" required>Yes, count me in</label>
+<fieldset><legend>Want to join a small pilot when we launch? (optional)</legend><div class="opts">
+<label><input type="radio" name="pilot_interest" value="Yes, count me in">Yes, count me in</label>
 <label><input type="radio" name="pilot_interest" value="Maybe, tell me more first">Maybe, tell me more first</label>
 <label><input type="radio" name="pilot_interest" value="No, just the waitlist">No, just the waitlist</label>
 </div></fieldset>
 
-<div class="grid2">
-<fieldset><label class="q" for="name">Your name</label>
-<input id="name" name="name" type="text" autocomplete="name" placeholder="First name is fine"></fieldset>
-<fieldset><label class="q" for="email">Email for the waitlist</label>
-<input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></fieldset>
-</div>
 
 <button type="submit" id="submitBtn">Join the waitlist</button>
 <p class="note">We are testing demand before building. Joining costs nothing and promises nothing except an honest update.</p>
